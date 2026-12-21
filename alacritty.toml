@@ -7,5 +7,5 @@ working_directory = "C:\\Users\\ryout\\"
   args = ["-c","zellij attach --index 0 --create"]
 
 [font]
-normal = { family = "Moralerspace Neon NF" }
+normal = { family = "Moralerspace Neon" }
 size = 11.6
